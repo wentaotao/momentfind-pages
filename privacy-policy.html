@@ -2,43 +2,153 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MomentFind — Privacy Policy</title>
+<meta name="description" content="MomentFind privacy policy: the app works on your iPhone. No network, no account, and no data collection.">
+<link rel="canonical" href="https://wentaotao.github.io/momentfind-pages/privacy-policy.html">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141210'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23D9A05B'%3EM%3C/text%3E%3C/svg%3E">
 <style>
-  body { font-family: -apple-system, "PingFang SC", Helvetica, Arial, sans-serif; background: #141210; color: #F2EEE8; max-width: 720px; margin: 0 auto; padding: 48px 24px; line-height: 1.6; }
-  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; color: #D9A05B; }
-  .badge { display: inline-block; background: #D9A05B; color: #141210; font-weight: 600; padding: 4px 12px; border-radius: 999px; font-size: 14px; }
-  strong { color: #F2EEE8; } a { color: #D9A05B; }
-  ul { padding-left: 20px; }
+  :root {
+    color-scheme: dark;
+    --bg: #141210;
+    --line: rgba(217, 160, 91, 0.35);
+    --text: #f2eee8;
+    --muted: #cbbfae;
+    --gold: #e0b36a;
+    --gold-deep: #d9a05b;
+    --ink: #141210;
+    --focus: #f3d7a0;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  a { color: var(--gold); }
+  a:hover { color: var(--focus); }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  .skip {
+    position: absolute;
+    left: 1rem;
+    top: 0;
+    transform: translateY(-120%);
+    background: var(--gold-deep);
+    color: var(--ink);
+    padding: 0.5rem 0.75rem;
+    z-index: 2;
+  }
+  .skip:focus { transform: none; }
+  .wrap {
+    width: min(42rem, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 1.1rem 0 calc(2.25rem + env(safe-area-inset-bottom));
+  }
+  .banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .wordmark {
+    margin: 0;
+    color: var(--gold);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+  .nav { display: flex; gap: 1rem; }
+  .nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .nav a[aria-current="page"] { color: var(--gold); font-weight: 700; }
+  main { padding-top: 1.5rem; }
+  h1 { margin: 0 0 0.75rem; font-size: clamp(1.8rem, 5vw, 2.1rem); line-height: 1.2; letter-spacing: -0.02em; }
+  h2 { margin: 2rem 0 0.5rem; color: var(--gold); font-size: 1.15rem; line-height: 1.35; }
+  p, li { color: var(--text); }
+  .badge {
+    display: inline-block;
+    background: var(--gold-deep);
+    color: var(--ink);
+    font-weight: 650;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.92rem;
+  }
+  ul { padding-left: 1.25rem; }
+  li + li { margin-top: 0.35rem; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .footer-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
+  footer p { margin: 0.45rem 0 0; }
 </style>
 </head>
 <body>
-<h1>Privacy Policy</h1>
-<p><span class="badge">No network. No account. No data collection.</span></p>
-<p><strong>Last updated: October 13, 2026</strong></p>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+  <header class="banner">
+    <a class="wordmark" href="index.html">MomentFind</a>
+    <nav class="nav" aria-label="Site">
+      <a href="privacy-policy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main id="content">
+    <h1>Privacy Policy</h1>
+    <p><span class="badge">No network. No account. No data collection.</span></p>
+    <p><strong>Last updated: October 13, 2026</strong></p>
 
-<h2>The short version</h2>
-<p>MomentFind works entirely on your device. Your photos and videos never leave it. The app has <strong>no networking capability at all</strong> — it cannot send your data anywhere even if it wanted to.</p>
+    <h2>The short version</h2>
+    <p>MomentFind works entirely on your device. Your photos and videos never leave it. The app has <strong>no networking capability at all</strong> — it cannot send your data anywhere even if it wanted to.</p>
 
-<h2>What the app does</h2>
-<p>MomentFind organizes your photo and video library into a private, on-device search index using a compact AI model that ships inside the app. Search, playback, and every other feature run locally on your iPhone.</p>
+    <h2>What the app does</h2>
+    <p>MomentFind organizes your photo and video library into a private, on-device search index using a compact AI model that ships inside the app. Search, playback, and every other feature run locally on your iPhone.</p>
 
-<h2>What we collect</h2>
-<ul>
-  <li><strong>Nothing.</strong> No analytics, no identifiers, no tracking, no advertising.</li>
-  <li>The app makes zero network requests. You can verify this with any network monitor.</li>
-</ul>
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Nothing.</strong> No analytics, no identifiers, no tracking, no advertising.</li>
+      <li>The app makes zero network requests. You can verify this with any network monitor.</li>
+    </ul>
 
-<h2>Photo library access</h2>
-<p>MomentFind requests full access to your photo library for one purpose: to read your photos and videos and build the local search index. The index is stored only on your device and can be erased at any time from the app's settings (or by deleting the app).</p>
+    <h2>Photo library access</h2>
+    <p>MomentFind requests full access to your photo library for one purpose: to read your photos and videos and build the local search index. The index is stored only on your device and can be erased at any time from the app's settings (or by deleting the app).</p>
 
-<h2>Children</h2>
-<p>The app contains no mature content and does not collect any data, including from children.</p>
+    <h2>Children</h2>
+    <p>The app contains no mature content and does not collect any data, including from children.</p>
 
-<h2>Changes</h2>
-<p>If this policy ever changes, the updated version will be posted on this page. Given the app's design, material changes are not expected.</p>
+    <h2>Changes</h2>
+    <p>If this policy ever changes, the updated version will be posted on this page. Given the app's design, material changes are not expected.</p>
 
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:support@momentfind.app">support@momentfind.app</a></p>
+    <h2>Contact</h2>
+    <p>Questions: <a href="mailto:support@momentfind.app">support@momentfind.app</a></p>
+  </main>
+  <footer>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html">MomentFind</a>
+      <a href="privacy-policy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <p><a href="mailto:support@momentfind.app">support@momentfind.app</a></p>
+  </footer>
+</div>
 </body>
 </html>
